@@ -1,0 +1,28 @@
+{
+  "name": "bedrock-afk-bot",
+  "version": "1.0.0",
+  "description": "世界上最稳定最强最好的Minecraft基岩版挂机机器人",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "minecraft",
+    "bedrock",
+    "afk",
+    "bot",
+    "aternos",
+    "server",
+    "keepalive"
+  ],
+  "author": "YourName",
+  "license": "MIT",
+  "dependencies": {
+    "bedrock-protocol": "^3.31.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
